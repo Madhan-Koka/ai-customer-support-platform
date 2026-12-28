@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Customer Support</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <main class="chat-card" aria-label="AI Customer Support Chat">
+      <!-- Simple Header -->
+      <header class="chat-header">
+        <div class="header-left">
+          <div class="avatar" aria-hidden="true">AI</div>
+          <div>
+            <h1>AI Customer Support</h1>
+            <div class="status-line">
+              <span class="status-dot" id="statusDot"></span>
+              <span id="statusText">Connecting...</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <select id="customerSelect" aria-label="Select customer">
+            <option value="CUST-101">Alice (CUST-101)</option>
+            <option value="CUST-102">Brian (CUST-102)</option>
+            <option value="CUST-103">Priya (CUST-103)</option>
+            <option value="CUST-104">David (CUST-104)</option>
+            <option value="CUST-105">Sofia (CUST-105)</option>
+            <option value="CUST-106">Liam (CUST-106)</option>
+          </select>
+          <button type="button" class="btn-ghost" id="newChatBtn">New Chat</button>
+          <a href="/docs" target="_blank" rel="noopener noreferrer" class="btn-link">API</a>
+        </div>
+      </header>
+
+      <!-- Messages -->
+      <section class="messages" id="messages" aria-live="polite">
+        <div class="msg-row assistant">
+          <div class="bubble">
+            <p>Hi! How can I help you today? You can ask about an order (like <code>ORD-1001</code>), refunds, shipping, or technical help.</p>
+          </div>
+        </div>
+
+        <div class="quick-actions" id="quickActions">
+          <button type="button" class="quick-btn" data-prompt="Where is my order ORD-1001?">Track my order</button>
+          <button type="button" class="quick-btn" data-prompt="I want a refund for order ORD-1001">Request a refund</button>
+          <button type="button" class="quick-btn" data-prompt="How long does standard shipping take?">Shipping info</button>
+          <button type="button" class="quick-btn" data-prompt="The app keeps crashing on my phone">App help</button>
+          <button type="button" class="quick-btn" data-prompt="Please connect me to a human agent">Talk to a human</button>
+        </div>
+      </section>
+
+      <!-- Input Bar -->
+      <form class="input-bar" id="chatForm">
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Type your message..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn-send" id="sendBtn" aria-label="Send message">
+          Send
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

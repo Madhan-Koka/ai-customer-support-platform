@@ -1,0 +1,124 @@
+text,intent
+Where is my order ORD-1001 right now?,order_status
+Can you check the status of my order?,order_status
+I want to track my recent order ORD-1002,order_status
+Has my package shipped yet?,order_status
+Track order ORD-1003 please,order_status
+What is the current status of order ORD-1004?,order_status
+Can I get an update on my purchase ORD-1005?,order_status
+My order says processing for days when will it ship?,order_status
+Is my order delivered yet?,order_status
+Look up order number ORD-1006 for me,order_status
+Check if my order has left the warehouse,order_status
+Order status inquiry for ORD-1007,order_status
+Where is the item I bought yesterday?,order_status
+Can you find my order history and latest status?,order_status
+I never got a confirmation update for my order,order_status
+Show me the tracking details for my order,order_status
+Why is my order still pending?,order_status
+Give me the status of order ORD-1008,order_status
+How long does standard shipping take?,shipping_delivery
+Do you offer overnight express delivery?,shipping_delivery
+My package says delivered but it is not at my door,shipping_delivery
+Can I change the shipping address on my order?,shipping_delivery
+Tracking has not updated for five days on my shipment,shipping_delivery
+What are your international shipping rates and times?,shipping_delivery
+My delivery is delayed what should I do?,shipping_delivery
+Is shipping free over a certain amount?,shipping_delivery
+The carrier left my package at the wrong address,shipping_delivery
+How many business days does expedited shipping take?,shipping_delivery
+Are customs fees included for international delivery?,shipping_delivery
+When will my package arrive?,shipping_delivery
+My tracking link is not working after label creation,shipping_delivery
+Can I redirect my shipped parcel to another address?,shipping_delivery
+Shipping cost question for express delivery,shipping_delivery
+Do you ship on weekends and holidays?,shipping_delivery
+I want a refund for my order ORD-1001,refund_request
+How do I return an item I bought last week?,refund_request
+Am I eligible for a refund on order ORD-1002?,refund_request
+What is your 30 day return policy?,refund_request
+I received a damaged product and want my money back,refund_request
+How long does it take for a refund to appear on my card?,refund_request
+Can I return a digital gift card for a refund?,refund_request
+I want to cancel and get a full refund for ORD-1003,refund_request
+The item is defective please issue a replacement or refund,refund_request
+Can I get store credit after 35 days?,refund_request
+I sent my return back a week ago where is my refund?,refund_request
+Please check refund eligibility for my order,refund_request
+Are opened final sale items refundable?,refund_request
+Refund request for wrong item delivered,refund_request
+I need a prepaid return label for my return,refund_request
+I was charged twice on my credit card,billing_payment
+Why was my card declined at checkout?,billing_payment
+Can I download an invoice PDF for my last payment?,billing_payment
+How do I cancel my monthly subscription?,billing_payment
+Where can I update my payment method?,billing_payment
+I see a duplicate pending charge on my bank statement,billing_payment
+How do I add a VAT tax ID to my billing invoice?,billing_payment
+Do you accept PayPal and Apple Pay?,billing_payment
+If I upgrade my plan today is it prorated?,billing_payment
+My promo code is not applying to my cart total,billing_payment
+I do not recognize this charge on my statement,billing_payment
+When does my annual subscription auto renew?,billing_payment
+Can I switch from monthly to annual billing?,billing_payment
+Payment error keeps happening during checkout,billing_payment
+Send me a receipt for my recent transaction,billing_payment
+I want to downgrade my plan next cycle,billing_payment
+The mobile app keeps crashing when I open it,technical_issue
+I am getting a 401 unauthorized error from your API,technical_issue
+Your website is very slow and freezing on checkout,technical_issue
+I encountered a 500 internal server error,technical_issue
+How do I clear the app cache on my phone?,technical_issue
+Getting 429 too many requests from the webhook API,technical_issue
+The dashboard page shows a blank screen,technical_issue
+Notifications stopped working after the latest update,technical_issue
+My browser hangs when uploading an attachment,technical_issue
+I found a bug in the settings panel,technical_issue
+Video playback fails with an unknown error code,technical_issue
+The sync feature is stuck loading forever,technical_issue
+Audio does not play in the desktop application,technical_issue
+System outage or server downtime right now?,technical_issue
+The export button does nothing when I click it,technical_issue
+I forgot my password and cannot log in,account_access
+My account is locked after too many failed attempts,account_access
+I did not receive the password reset email,account_access
+How do I reset my two factor authentication 2FA?,account_access
+SSO login is failing with an invalid token error,account_access
+I need to change the email address on my account,account_access
+Cannot sign into my profile on a new device,account_access
+Help me recover access to my deactivated account,account_access
+My verification code is rejected every time,account_access
+I suspect unauthorized access to my account,account_access
+How do I enable multi factor authentication?,account_access
+Unlock my login please I entered the wrong password,account_access
+I lost my phone with the authenticator app,account_access
+My session keeps expiring immediately after login,account_access
+What are your customer support hours?,general_inquiry
+Hello I have a quick question about your company,general_inquiry
+Where are your fulfillment centers located?,general_inquiry
+Do you offer enterprise plans for large teams?,general_inquiry
+Can you tell me what products and services you provide?,general_inquiry
+How do I contact customer support by email?,general_inquiry
+Thanks for the help have a great day,general_inquiry
+Are you open on weekends?,general_inquiry
+Do you have a warranty on hardware items?,general_inquiry
+Where can I read your privacy policy and terms?,general_inquiry
+Hi there can you help me with something?,general_inquiry
+Do you offer student or nonprofit discounts?,general_inquiry
+How long has your company been in business?,general_inquiry
+I am just browsing and want general info,general_inquiry
+Speak to a human agent right now,human_escalation
+I want to file a formal complaint about terrible service,human_escalation
+Escalate this ticket to a supervisor immediately,human_escalation
+This is unacceptable I want to talk to a manager,human_escalation
+Transfer me to a live representative please,human_escalation
+I am going to dispute this with my bank and file a chargeback,human_escalation
+Legal action will be taken if this is not resolved today,human_escalation
+Your bot is not helping connect me to a real person,human_escalation
+I need urgent manual review from a senior specialist,human_escalation
+Please open an escalated ticket for this fraud issue,human_escalation
+I demand to speak with customer relations management,human_escalation
+Connect me to a Tier 2 engineer right away,human_escalation
+My refund is over 500 dollars and needs specialist approval,human_escalation
+This is the third time I am contacting you escalate now,human_escalation
+I want to report a serious security breach urgently,human_escalation
