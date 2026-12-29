@@ -1,0 +1,23 @@
+services:
+  support-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai-customer-support-platform
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////app/storage/support_platform.db
+      # Optional: set OPENAI_API_KEY in your shell or .env to enable live OpenAI generation
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      EMBEDDING_MODEL_NAME: ${EMBEDDING_MODEL_NAME:-all-MiniLM-L6-v2}
+      DEFAULT_CLUSTERS: ${DEFAULT_CLUSTERS:-5}
+      INTENT_CONFIDENCE_THRESHOLD: ${INTENT_CONFIDENCE_THRESHOLD:-0.35}
+      CORS_ORIGINS: ${CORS_ORIGINS:-*}
+    volumes:
+      - support_storage:/app/storage
+    restart: unless-stopped
+
+volumes:
+  support_storage:

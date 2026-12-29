@@ -85,6 +85,36 @@ Open the web console and API docs at:
 
 ---
 
+## Run with Docker
+
+### Option A: Docker Compose (Recommended)
+
+```bash
+docker compose up --build
+```
+
+Open:
+- **Simple Chat UI:** http://127.0.0.1:8000/ui
+- **Swagger API Docs:** http://127.0.0.1:8000/docs
+- **Health Check:** http://127.0.0.1:8000/api/v1/health
+
+To run in the background or stop:
+```bash
+docker compose up -d --build
+docker compose down
+```
+
+### Option B: Plain Docker
+
+```bash
+docker build -t ai-customer-support-platform .
+docker run -d --name support-api -p 8000:8000 -v support_storage:/app/storage ai-customer-support-platform
+```
+
+*(Optional)* Pass `-e OPENAI_API_KEY=sk-...` (or put it in `.env` when using Docker Compose) to enable live OpenAI generation.
+
+---
+
 ## REST API Endpoints
 
 | Method | Endpoint | Description |
